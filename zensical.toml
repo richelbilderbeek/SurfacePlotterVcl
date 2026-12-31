@@ -2,7 +2,7 @@
 site_name = "SurfacePlotter (VCL)"
 site_url = "https://richelbilderbeek.github.io/SurfacePlotterVcl/"
 repo_url = "https://github.com/richelbilderbeek/SurfacePlotterVcl"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
 extra_javascript = [
